@@ -1,0 +1,157 @@
+{
+  "SEEDELFOR": {
+    "SEE_AG": {
+      "@COPYRIGHT": "aurebus",
+      "@CREATION_DATE": "28/11/2024",
+      "@MESSAGE": "ORDERS"
+    },
+    "CNT": [
+      {
+        "IC": {
+          "TRANSMISSION_DATE": "20250805",
+          "TRANSMISSION_TIME": "151200",
+          "INTERCHANGE_CONTROL_NUMBER": "ANONYMIZED_NUMBER",
+          "SENDER": "ANONYMIZED_NUMBER",
+          "SENDER_QUALIFIER": "14",
+          "RECEIVER": "ANONYMIZED_NUMBER",
+          "RECEIVER_QUALIFIER": "14",
+          "SYNTAX_IDENTIFIER": "UNOC",
+          "SYNTAX_VERSION": "3"
+        },
+        "GRP": [
+          {
+            "MSG": [
+              {
+                "ME": {
+                  "MESSAGE_NUMBER": "ANONYMIZED_NUMBER",
+                  "MESSAGE_TYPE": "ORDERS",
+                  "MESSAGE_TYPE_VERSION": "D",
+                  "MESSAGE_TYPE_RELEASE": "96A",
+                  "CONTROLLING_AGENCY": "UN"
+                },
+                "ADD": [
+                  {
+                    "QUALIFIER": "BY",
+                    "IDENTIFIER": "ANONYMIZED_NUMBER"
+                  },
+                  {
+                    "QUALIFIER": "SU",
+                    "IDENTIFIER": "ANONYMIZED_NUMBER",
+                    "PARTY_NAME_1": "Company Name"
+                  },
+                  {
+                    "QUALIFIER": "DP",
+                    "IDENTIFIER": "ANONYMIZED_NUMBER",
+                    "PARTY_NAME_1": "Company Name for Delivery",
+                    "STREET_1": "Street Name",
+                    "CITY": "City Name",
+                    "POSTAL_CODE": "2310",
+                    "COUNTRY_CODE": "BE"
+                  }
+                ],
+                "REF": [
+                  {
+                    "QUALIFIER": "ON",
+                    "REFERENCE": "1234567890"
+                  }
+                ],
+                "DATE": [
+                  {
+                    "QUALIFIER": "137",
+                    "DATE": "20250805"
+                  },
+                  {
+                    "QUALIFIER": "2",
+                    "DATE": "20250805"
+                  }
+                ],
+                "CURRENCY": [
+                  {
+                    "QUALIFIER": "2",
+                    "CURRENCY": "EUR"
+                  }
+                ],
+                "ITEM": [
+                  {
+                    "ITEM_POS": {
+                      "LINE_ITEM_NUMBER": "10",
+                      "ITEM_DESCRIPTION": [
+                        "Item ABC"
+                      ]
+                    },
+                    "ITEM_NUMBER": [
+                      {
+                        "QUALIFIER": "IN",
+                        "ITEM_NUMBER": "1099999"
+                      },
+                      {
+                        "QUALIFIER": "SA",
+                        "ITEM_NUMBER": "WT-GH-1"
+                      }
+                    ],
+                    "QTY": [
+                      {
+                        "QUALIFIER": "21",
+                        "QUANTITY": "10",
+                        "QUANTITY_UNIT": "PCE"
+                      }
+                    ],
+                    "AMOUNT_DETAILS": [
+                      {
+                        "QUALIFIER": "203",
+                        "AMOUNT": "52.4"
+                      },
+                      {
+                        "QUALIFIER": "AAA",
+                        "AMOUNT": "5.24",
+                        "PRICE_UNIT": "1",
+                        "MEASURE_UNIT_QUALIFIER": "PCE"
+                      }
+                    ]
+                  },
+                  {
+                    "ITEM_POS": {
+                      "LINE_ITEM_NUMBER": "20",
+                      "ITEM_DESCRIPTION": [
+                        "Item ZZZ"
+                      ]
+                    },
+                    "ITEM_NUMBER": [
+                      {
+                        "QUALIFIER": "IN",
+                        "ITEM_NUMBER": "1097123"
+                      },
+                      {
+                        "QUALIFIER": "SA",
+                        "ITEM_NUMBER": "R2D2-72"
+                      }
+                    ],
+                    "QTY": [
+                      {
+                        "QUALIFIER": "21",
+                        "QUANTITY": "1",
+                        "QUANTITY_UNIT": "PCE"
+                      }
+                    ],
+                    "AMOUNT_DETAILS": [
+                      {
+                        "QUALIFIER": "203",
+                        "AMOUNT": "291"
+                      },
+                      {
+                        "QUALIFIER": "AAA",
+                        "AMOUNT": "291",
+                        "PRICE_UNIT": "1",
+                        "MEASURE_UNIT_QUALIFIER": "PCE"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

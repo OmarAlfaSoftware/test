@@ -1,0 +1,226 @@
+﻿{
+   "CodeGenerationMode": 4,
+   "ContextClassName": "AppDbContext",
+   "ContextNamespace": null,
+   "FilterSchemas": false,
+   "IncludeConnectionString": false,
+   "MinimumProductVersion": "2.6.0",
+   "ModelNamespace": null,
+   "OutputContextPath": "Context",
+   "OutputPath": "Models",
+   "PreserveCasingWithRegex": true,
+   "ProjectRootNamespace": "CoreSystem.DAL.Context",
+   "Schemas": null,
+   "SelectedHandlebarsLanguage": 2,
+   "SelectedToBeGenerated": 0,
+   "T4TemplatePath": null,
+   "Tables": [
+      {
+         "Name": "public.Locations",
+         "ObjectType": 0
+      },
+      {
+         "Name": "public.tAmazonAccount",
+         "ObjectType": 0
+      },
+      {
+         "Name": "public.tAttribute",
+         "ObjectType": 0
+      },
+      {
+         "Name": "public.tAttributeEnabledMarketplaces",
+         "ObjectType": 0
+      },
+      {
+         "Name": "public.tAttributeGroup",
+         "ObjectType": 0
+      },
+      {
+         "Name": "public.tAttributeValue",
+         "ObjectType": 0
+      },
+      {
+         "Name": "public.tCondition",
+         "ObjectType": 0
+      },
+      {
+         "Name": "public.tCustomer",
+         "ObjectType": 0
+      },
+      {
+         "Name": "public.tCustomerAddress",
+         "ObjectType": 0
+      },
+      {
+         "Name": "public.tCustomerGroup",
+         "ObjectType": 0
+      },
+      {
+         "Name": "public.tEbayAccount",
+         "ObjectType": 0
+      },
+      {
+         "Name": "public.tKauflandAccount",
+         "ObjectType": 0
+      },
+      {
+         "Name": "public.tLanguage",
+         "ObjectType": 0
+      },
+      {
+         "Name": "public.tLogEntry",
+         "ObjectType": 0
+      },
+      {
+         "Name": "public.tLogLevel",
+         "ObjectType": 0
+      },
+      {
+         "Name": "public.tLogType",
+         "ObjectType": 0
+      },
+      {
+         "Name": "public.tManufacturer",
+         "ObjectType": 0
+      },
+      {
+         "Name": "public.tMarketplaceCategory",
+         "ObjectType": 0
+      },
+      {
+         "Name": "public.tMarketplaceConfiguration",
+         "ObjectType": 0
+      },
+      {
+         "Name": "public.tMarketplaceType",
+         "ObjectType": 0
+      },
+      {
+         "Name": "public.tOdooAccounts",
+         "ObjectType": 0
+      },
+      {
+         "Name": "public.tOrder",
+         "ObjectType": 0
+      },
+      {
+         "Name": "public.tOrderPosition",
+         "ObjectType": 0
+      },
+      {
+         "Name": "public.tOttoAccount",
+         "ObjectType": 0
+      },
+      {
+         "Name": "public.tPaymentMethod",
+         "ObjectType": 0
+      },
+      {
+         "Name": "public.tProduct",
+         "ObjectType": 0
+      },
+      {
+         "Name": "public.tProductAttributeMapping",
+         "ObjectType": 0
+      },
+      {
+         "Name": "public.tProductCategory",
+         "ObjectType": 0
+      },
+      {
+         "Name": "public.tProductCategoryMapping",
+         "ObjectType": 0
+      },
+      {
+         "Name": "public.tProductCategoryMappingMarketplaces",
+         "ObjectType": 0
+      },
+      {
+         "Name": "public.tProductDescription",
+         "ObjectType": 0
+      },
+      {
+         "Name": "public.tProductImage",
+         "ObjectType": 0
+      },
+      {
+         "Name": "public.tProductImageMapping",
+         "ObjectType": 0
+      },
+      {
+         "Name": "public.tProductStock",
+         "ObjectType": 0
+      },
+      {
+         "Name": "public.tProductVariants",
+         "ObjectType": 0
+      },
+      {
+         "Name": "public.tResponsiblePersonGPSR",
+         "ObjectType": 0
+      },
+      {
+         "Name": "public.tSalesChannelProductMapping",
+         "ObjectType": 0
+      },
+      {
+         "Name": "public.tShippingMethod",
+         "ObjectType": 0
+      },
+      {
+         "Name": "public.tShippingPackage",
+         "ObjectType": 0
+      },
+      {
+         "Name": "public.tShopifyAccount",
+         "ObjectType": 0
+      },
+      {
+         "Name": "public.tSupplier",
+         "ObjectType": 0
+      },
+      {
+         "Name": "public.tTecDocAccount",
+         "ObjectType": 0
+      },
+      {
+         "Name": "public.tVariant_Attribute",
+         "ObjectType": 0
+      },
+      {
+         "Name": "public.tVatType",
+         "ObjectType": 0
+      },
+      {
+         "Name": "public.UserLocations",
+         "ObjectType": 0
+      }
+   ],
+   "UiHint": null,
+   "UncountableWords": null,
+   "UseAsyncStoredProcedureCalls": true,
+   "UseBoolPropertiesWithoutDefaultSql": false,
+   "UseDatabaseNames": true,
+   "UseDatabaseNamesForRoutines": true,
+   "UseDateOnlyTimeOnly": false,
+   "UseDbContextSplitting": false,
+   "UseDecimalDataAnnotationForSprocResult": true,
+   "UseFluentApiOnly": true,
+   "UseHandleBars": false,
+   "UseHierarchyId": false,
+   "UseInflector": true,
+   "UseInternalAccessModifiersForSprocsAndFunctions": false,
+   "UseLegacyPluralizer": false,
+   "UseManyToManyEntity": false,
+   "UseNoDefaultConstructor": false,
+   "UseNoNavigations": false,
+   "UseNoObjectFilter": false,
+   "UseNodaTime": false,
+   "UseNullableReferences": false,
+   "UsePrefixNavigationNaming": false,
+   "UseSchemaFolders": false,
+   "UseSchemaNamespaces": false,
+   "UseSpatial": false,
+   "UseT4": false,
+   "UseT4Split": false
+}
