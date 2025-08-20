@@ -1,0 +1,435 @@
+{
+  "SEEINVOIC": {
+    "SEE_AG": {
+      "@COPYRIGHT": "aurebus",
+      "@CREATION_DATE": "2024-12-05",
+      "@MESSAGE": "SEEINVOIC_V3_0"
+    },
+    "CNT": [
+      {
+        "IC": {
+          "TRANSMISSION_DATE": "20241205",
+          "TRANSMISSION_TIME": "113121",
+          "INTERCHANGE_CONTROL_NUMBER": "3811",
+          "SENDER": "4399901XXXXXX",
+          "RECEIVER": "4028923XXXXXX",
+          "APPLICATION_REFERENCE": "INVOIC",
+          "SYNTAX_IDENTIFIER": "UNOC",
+          "SYNTAX_VERSION": "3"
+        },
+        "GRP": [
+          {
+            "MSG": [
+              {
+                "ME": {
+                  "MESSAGE_NUMBER": "2342652655",
+                  "MESSAGE_TYPE": "INVOIC",
+                  "MESSAGE_TYPE_VERSION": "D",
+                  "MESSAGE_TYPE_RELEASE": "96A",
+                  "CONTROLLING_AGENCY": "UN",
+                  "ADDITIONAL_INFO": "380"
+                },
+                "ADD": [
+                  {
+                    "QUALIFIER": "SU",
+                    "IDENTIFIER": "4399901XXXXXX",
+                    "PARTY_NAME_1": "Company Germany GmbH",
+                    "STREET_1": "Streetname 1",
+                    "CITY": "City",
+                    "POSTAL_CODE": "28844",
+                    "COUNTRY_CODE": "DE",
+                    "ADDITIONAL_DATA": [
+                      {
+                        "QUALIFIER": "FC",
+                        "DATA": "111/222/12345"
+                      },
+                      {
+                        "QUALIFIER": "XA",
+                        "DATA": "DE 2499XXXX"
+                      },
+                      {
+                        "QUALIFIER": "VA",
+                        "DATA": "DE129XXXXXX"
+                      }
+                    ],
+                    "CONTACT": [
+                      {
+                        "PERSON": "Taylor Swift",
+                        "CONTACT_NUMBERS": [
+                          {
+                            "QUALIFIER": "TE",
+                            "NUMBER": "00491111111111"
+                          },
+                          {
+                            "QUALIFIER": "FX",
+                            "NUMBER": "0049222222222"
+                          }
+                        ]
+                      }
+                    ],
+                    "ACCOUNT_INFORMATION": [
+                      {
+                        "QUALIFIER": "RB",
+                        "ACCOUNT_NUMBER": "DE111111111111",
+                        "SWIFT_CODE": "TUBDDEDD",
+                        "BANK_NAME": "HSBC bank Germany Dusseldorf",
+                        "ACCOUNT_HOLDER_NAME": "Company Germany GmbH"
+                      }
+                    ]
+                  },
+                  {
+                    "QUALIFIER": "BY",
+                    "IDENTIFIER": "4028923XXXXXX",
+                    "PARTY_NAME_1": "ElectronicPartner Handel  SE",
+                    "STREET_1": "Mündelheimer Weg 40",
+                    "CITY": "Düsseldorf",
+                    "POSTAL_CODE": "40472",
+                    "COUNTRY_CODE": "DE",
+                    "ADDITIONAL_DATA": [
+                      {
+                        "QUALIFIER": "IT",
+                        "DATA": "0000111111"
+                      }
+                    ]
+                  },
+                  {
+                    "QUALIFIER": "RE",
+                    "IDENTIFIER": "4028923XXXXXX",
+                    "PARTY_NAME_1": "ElectronicPartner Handel  SE",
+                    "STREET_1": "Mündelheimer Weg 40",
+                    "CITY": "Düsseldorf",
+                    "POSTAL_CODE": "40472",
+                    "COUNTRY_CODE": "DE",
+                    "ADDITIONAL_DATA": [
+                      {
+                        "QUALIFIER": "VA",
+                        "DATA": "DE814159292"
+                      }
+                    ]
+                  },
+                  {
+                    "QUALIFIER": "IV",
+                    "IDENTIFIER": "4028923XXXXXX",
+                    "PARTY_NAME_1": "ElectronicPartner Handel  SE",
+                    "STREET_1": "Mündelheimer Weg 40",
+                    "CITY": "Düsseldorf",
+                    "POSTAL_CODE": "40472",
+                    "COUNTRY_CODE": "DE",
+                    "ADDITIONAL_DATA": [
+                      {
+                        "QUALIFIER": "VA",
+                        "DATA": "DE814159292"
+                      }
+                    ]
+                  },
+                  {
+                    "QUALIFIER": "CN",
+                    "IDENTIFIER": "4028923XXXXXX",
+                    "PARTY_NAME_1": "ElectronicPartner Handel  SE",
+                    "STREET_1": "Mündelheimer Weg 40",
+                    "CITY": "Düsseldorf",
+                    "POSTAL_CODE": "40472",
+                    "COUNTRY_CODE": "DE"
+                  },
+                  {
+                    "QUALIFIER": "DP",
+                    "IDENTIFIER": "4399901XXXXXX",
+                    "PARTY_NAME_1": "Delivery Party",
+                    "STREET_1": "Some Street 2",
+                    "CITY": "SomeCity",
+                    "POSTAL_CODE": "69198",
+                    "COUNTRY_CODE": "DE"
+                  }
+                ],
+                "REF": [
+                  {
+                    "QUALIFIER": "ON",
+                    "REFERENCE": "9898454354",
+                    "REFERENCE_DATE": "20241115"
+                  },
+                  {
+                    "QUALIFIER": "DQ",
+                    "REFERENCE": "5432123435",
+                    "REFERENCE_DATE": "20241203"
+                  },
+                  {
+                    "QUALIFIER": "IV",
+                    "REFERENCE": "2342652655",
+                    "REFERENCE_DATE": "20241203"
+                  },
+                  {
+                    "QUALIFIER": "CD",
+                    "REFERENCE": "12312312312",
+                    "REFERENCE_DATE": "20241203"
+                  }
+                ],
+                "TXT": [
+                  {
+                    "QUALIFIER": "AAB",
+                    "TEXT_LINE": [
+                      "Bank Informationen des Lieferanten:",
+                      "IBAN: DE44444444444444",
+                      "BIC: TUBDDEDD"
+                    ]
+                  },
+                  {
+                    "QUALIFIER": "SUR",
+                    "TEXT_LINE": [
+                      "Lieferschein  Nr.35266265263625        Leistungsdatum 05.12.2024"
+                    ]
+                  }
+                ],
+                "DATE": [
+                  {
+                    "QUALIFIER": "137",
+                    "DATE": "20241203"
+                  },
+                  {
+                    "QUALIFIER": "35",
+                    "DATE": "20241203"
+                  }
+                ],
+                "CURRENCY": [
+                  {
+                    "QUALIFIER": "2",
+                    "CURRENCY": "EUR"
+                  }
+                ],
+                "TAX": [
+                  {
+                    "QUALIFIER": "VAT",
+                    "TAX_PERCENTAGE": "19.000",
+                    "ADDITIONAL_INFO": "VAT"
+                  }
+                ],
+                "TERMS_OF_PAYMENT": [
+                  {
+                    "QUALIFIER": "3",
+                    "DATE": [
+                      {
+                        "QUALIFIER": "13",
+                        "DATE": "20250201"
+                      },
+                      {
+                        "QUALIFIER": "140",
+                        "DATE": "20250201"
+                      }
+                    ]
+                  }
+                ],
+                "AMOUNT": [
+                  {
+                    "QUALIFIER": "79",
+                    "AMOUNT": "825.00",
+                    "CURRENCY": "EUR"
+                  },
+                  {
+                    "QUALIFIER": "86",
+                    "AMOUNT": "981.75",
+                    "CURRENCY": "EUR"
+                  },
+                  {
+                    "QUALIFIER": "124",
+                    "AMOUNT": "156.75",
+                    "CURRENCY": "EUR"
+                  },
+                  {
+                    "QUALIFIER": "125",
+                    "AMOUNT": "825.00",
+                    "CURRENCY": "EUR"
+                  }
+                ],
+                "ITEM": [
+                  {
+                    "ITEM_POS": {
+                      "LINE_ITEM_NUMBER": "10",
+                      "ITEM_DESCRIPTION": [
+                        "Blue item"
+                      ]
+                    },
+                    "ITEM_NUMBER": [
+                      {
+                        "QUALIFIER": "EN",
+                        "NUMBER": "3899999999999"
+                      },
+                      {
+                        "QUALIFIER": "IN",
+                        "NUMBER": "1999999"
+                      },
+                      {
+                        "QUALIFIER": "SA",
+                        "NUMBER": "799999"
+                      }
+                    ],
+                    "QTY": [
+                      {
+                        "QUALIFIER": "47",
+                        "QUANTITY": "1",
+                        "QUANTITY_UNIT": "ST"
+                      }
+                    ],
+                    "AMOUNT": [
+                      {
+                        "QUALIFIER": "203",
+                        "AMOUNT": "309",
+                        "CURRENCY": "EUR"
+                      }
+                    ],
+                    "REF": [
+                      {
+                        "QUALIFIER": "ON",
+                        "REFERENCE": "9898454354",
+                        "REFERENCE_DATE": "20241115"
+                      },
+                      {
+                        "QUALIFIER": "DQ",
+                        "REFERENCE": "5432123435",
+                        "REFERENCE_DATE": "20241129"
+                      }
+                    ],
+                    "DATE": [
+                      {
+                        "QUALIFIER": "35",
+                        "DATE": "20241129"
+                      }
+                    ],
+                    "TAX": [
+                      {
+                        "QUALIFIER": "VAT",
+                        "TAX_PERCENTAGE": "19",
+                        "ADDITIONAL_INFO": "VAT"
+                      }
+                    ],
+                    "PRI": [
+                      {
+                        "QUALIFIER": "AAA",
+                        "PRICE": "309"
+                      },
+                      {
+                        "QUALIFIER": "AAB",
+                        "PRICE": "309"
+                      }
+                    ]
+                  },
+                  {
+                    "ITEM_POS": {
+                      "LINE_ITEM_NUMBER": "20",
+                      "ITEM_DESCRIPTION": [
+                        "Red item"
+                      ]
+                    },
+                    "ITEM_NUMBER": [
+                      {
+                        "QUALIFIER": "EN",
+                        "NUMBER": "3899999999991"
+                      },
+                      {
+                        "QUALIFIER": "IN",
+                        "NUMBER": "1999991"
+                      },
+                      {
+                        "QUALIFIER": "SA",
+                        "NUMBER": "799991"
+                      }
+                    ],
+                    "QTY": [
+                      {
+                        "QUALIFIER": "47",
+                        "QUANTITY": "2",
+                        "QUANTITY_UNIT": "ST"
+                      }
+                    ],
+                    "AMOUNT": [
+                      {
+                        "QUALIFIER": "203",
+                        "AMOUNT": "516",
+                        "CURRENCY": "EUR"
+                      }
+                    ],
+                    "REF": [
+                      {
+                        "QUALIFIER": "ON",
+                        "REFERENCE": "9898454354",
+                        "REFERENCE_DATE": "20241115"
+                      },
+                      {
+                        "QUALIFIER": "DQ",
+                        "REFERENCE": "5432123435",
+                        "REFERENCE_DATE": "20241129"
+                      }
+                    ],
+                    "DATE": [
+                      {
+                        "QUALIFIER": "35",
+                        "DATE": "20241129"
+                      }
+                    ],
+                    "TAX": [
+                      {
+                        "QUALIFIER": "VAT",
+                        "TAX_PERCENTAGE": "19",
+                        "ADDITIONAL_INFO": "VAT"
+                      }
+                    ],
+                    "PRI": [
+                      {
+                        "QUALIFIER": "AAA",
+                        "PRICE": "258"
+                      },
+                      {
+                        "QUALIFIER": "AAB",
+                        "PRICE": "258"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "SUMMARY": {
+              "AMOUNT": [
+                {
+                  "QUALIFIER": "79",
+                  "AMOUNT": "825.00",
+                  "CURRENCY": "EUR"
+                },
+                {
+                  "QUALIFIER": "86",
+                  "AMOUNT": "981.75",
+                  "CURRENCY": "EUR"
+                },
+                {
+                  "QUALIFIER": "124",
+                  "AMOUNT": "156.75",
+                  "CURRENCY": "EUR"
+                },
+                {
+                  "QUALIFIER": "125",
+                  "AMOUNT": "825.00",
+                  "CURRENCY": "EUR"
+                }
+              ],
+              "TAX": [
+                {
+                  "QUALIFIER": "VAT",
+                  "TAX_PERCENTAGE": "19",
+                  "AMOUNT": [
+                    {
+                      "QUALIFIER": "124",
+                      "AMOUNT": "156.75",
+                      "CURRENCY": "EUR"
+                    },
+                    {
+                      "QUALIFIER": "125",
+                      "AMOUNT": "825.00",
+                      "CURRENCY": "EUR"
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

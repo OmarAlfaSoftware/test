@@ -1,0 +1,168 @@
+{
+    "SEEDESADV": {
+        "SEE_AG": {
+            "@COPYRIGHT": "x",
+            "@CREATION_DATE": "2024-12-05",
+            "@MESSAGE": "SEEDESADV_V3_0"
+        },
+        "CNT": [
+            {
+                "IC": {
+                    "SENDER": "Sender GLN",
+                    "RECEIVER": "431156XXXXXXX"
+                },
+                "GRP": [
+                    {
+                        "MSG": [
+                            {
+                                "ME": {
+                                    "MESSAGE_NUMBER": "67890"
+                                },
+                                "ADD": [
+                                    {
+                                        "QUALIFIER": "SU",
+                                        "IDENTIFIER": "4045134XXXXXX",
+                                        "NAME_1": "Handelsgesellschaft mbH"
+                                    },
+                                    {
+                                        "QUALIFIER": "BY",
+                                        "IDENTIFIER": "431156XXXXXXX",
+                                        "NAME_1": "Buyer Zentrale AG und Co. KG"
+                                    },
+                                    {
+                                        "QUALIFIER": "IV",
+                                        "IDENTIFIER": "431156XXXXXXX",
+                                        "NAME_1": "Buyer Zentrale AG und Co. KG"
+                                    },
+                                    {
+                                        "QUALIFIER": "DP",
+                                        "IDENTIFIER": "4260756XXXXXX",
+                                        "NAME_1": "Company GmbH & Co. KG",
+                                        "STREET_1": "Streetname 16",
+                                        "CITY": "Hamburg",
+                                        "POSTAL_CODE": "20095",
+                                        "COUNTRY": "DE"
+                                    },
+                                    {
+                                        "QUALIFIER": "UC",
+                                        "IDENTIFIER": "4260756XXXXXX",
+                                        "NAME_1": "Company GmbH & Co. KG",
+                                        "STREET_1": "Streetname 16",
+                                        "CITY": "Hamburg",
+                                        "POSTAL_CODE": "20095",
+                                        "COUNTRY": "DE"
+                                    }
+                                ],
+                                "ASN": [
+                                    {
+                                        "REF": [
+                                            {
+                                                "QUALIFIER": "ON",
+                                                "REFERENCE": "ANONYMIZED_NUMBER",
+                                                "REFERENCE_DATE": "20250805"
+                                            }
+                                        ],
+                                        "DATE": [
+                                            {
+                                                "QUALIFIER": "137",
+                                                "DATE": "20250805"
+                                            },
+                                            {
+                                                "QUALIFIER": "2",
+                                                "DATE": "20250805"
+                                            }
+                                        ],
+                                        "ITEM": [
+                                            {
+                                                "ITEM_POS": {
+                                                    "LINE_ITEM_NUMBER": "10",
+                                                    "ITEM_DESCRIPTION": [
+                                                        "Blue item"
+                                                    ]
+                                                },
+                                                "ITEM_NUMBER": [
+                                                    {
+                                                        "QUALIFIER": "SA",
+                                                        "ITEM_NUMBER": "1234"
+                                                    },
+                                                    {
+                                                        "QUALIFIER": "IN",
+                                                        "ITEM_NUMBER": "567878"
+                                                    },
+                                                    {
+                                                        "QUALIFIER": "EN",
+                                                        "ITEM_NUMBER": "4045134XXXXXX"
+                                                    }
+                                                ],
+                                                "WEIGHT_AND_VOLUME": {
+                                                    "NET_WEIGHT": "80",
+                                                    "GROSS_WEIGHT": "100",
+                                                    "UNIT_OF_WEIGHT": "KGM",
+                                                    "LENGTH": "100",
+                                                    "WIDTH": "120",
+                                                    "HEIGHT": "80",
+                                                    "MEASUREMENT_UNIT": "MTR"
+                                                },
+                                                "QTY": [
+                                                    {
+                                                        "QUALIFIER": "12",
+                                                        "QUANTITY": "2",
+                                                        "QUANTITY_UNIT": "PCE"
+                                                    }
+                                                ],
+                                                "PAC": {
+                                                    "PACKAGE": {
+                                                        "PACKAGE_NUMBER_FROM": "1"
+                                                    }
+                                                }
+
+                                            },
+                                            {
+                                                "ITEM_POS": {
+                                                    "LINE_ITEM_NUMBER": "20",
+                                                    "ITEM_DESCRIPTION": [
+                                                        "Red item"
+                                                    ]
+                                                },
+                                                "ITEM_NUMBER": [
+                                                    {
+                                                        "QUALIFIER": "SA",
+                                                        "ITEM_NUMBER": "3737578"
+                                                    },
+                                                    {
+                                                        "QUALIFIER": "IN",
+                                                        "ITEM_NUMBER": "532536"
+                                                    },
+                                                    {
+                                                        "QUALIFIER": "EN",
+                                                        "ITEM_NUMBER": "4045444XXXXXX"
+                                                    }
+                                                ],
+                                                "WEIGHT_AND_VOLUME": {
+                                                    "NET_WEIGHT": "300",
+                                                    "GROSS_WEIGHT": "350",
+                                                    "UNIT_OF_WEIGHT": "KGM",
+                                                    "LENGTH": "100",
+                                                    "WIDTH": "120",
+                                                    "HEIGHT": "130",
+                                                    "MEASUREMENT_UNIT": "MTR"
+                                                },
+                                                "QTY": [
+                                                    {
+                                                        "QUALIFIER": "12",
+                                                        "QUANTITY": "3",
+                                                        "QUANTITY_UNIT": "PCE"
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

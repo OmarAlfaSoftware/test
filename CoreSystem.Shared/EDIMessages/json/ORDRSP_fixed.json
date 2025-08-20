@@ -1,0 +1,432 @@
+{
+  "SEEDELFOR": {
+    "SEE_AG": {
+      "@COPYRIGHT": "aurebus",
+      "@CREATION_DATE": "2025-08-05",
+      "@MESSAGE": "SEEDELFOR_V3_0"
+    },
+    "CNT": [
+      {
+        "IC": {
+          "SENDER": "GLN Sender",
+          "RECEIVER": "GLN Receiver",
+          "APPLICATION_REFERENCE": "ORDERS"
+        },
+        "GRP": [
+          {
+            "MSG": [
+              {
+                "ME": {
+                  "MESSAGE_NUMBER": "442198"
+                },
+                "ADD": [
+                  {
+                    "QUALIFIER": "BY",
+                    "IDENTIFIER": "ANONYMIZED_NUMBER",
+                    "PARTY_NAME_1": "Company name",
+                    "PARTY_NAME_2": null,
+                    "PARTY_NAME_3": null,
+                    "STREET_1": "Street Name",
+                    "CITY": "City Name",
+                    "POSTAL_CODE": "48123",
+                    "COUNTRY_CODE": "DE",
+                    "ADDITIONAL_DATA": [
+                      {
+                        "QUALIFIER": "ADE",
+                        "DATA": "1256624"
+                      }
+                    ],
+                    "CONTACT": [
+                      {
+                        "CONTACT_NUMBERS": [
+                          {
+                            "QUALIFIER": "TE",
+                            "NUMBER": "ANONYMIZED_NUMBER"
+                          },
+                          {
+                            "QUALIFIER": "TF",
+                            "NUMBER": "ANONYMIZED_NUMBER"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "QUALIFIER": "IV",
+                    "IDENTIFIER": "ANONYMIZED_NUMBER",
+                    "PARTY_NAME_1": "Company Name",
+                    "PARTY_NAME_2": null,
+                    "PARTY_NAME_3": null,
+                    "STREET_1": "Street Name",
+                    "CITY": "City Name",
+                    "POSTAL_CODE": "48249",
+                    "COUNTRY_CODE": "DE",
+                    "ADDITIONAL_DATA": [
+                      {
+                        "QUALIFIER": "ADE",
+                        "DATA": "1256624"
+                      }
+                    ],
+                    "CONTACT": [
+                      {
+                        "CONTACT_NUMBERS": [
+                          {
+                            "QUALIFIER": "TE",
+                            "NUMBER": "ANONYMIZED_NUMBER"
+                          },
+                          {
+                            "QUALIFIER": "TF",
+                            "NUMBER": "ANONYMIZED_NUMBER"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "QUALIFIER": "DP",
+                    "IDENTIFIER": "ANONYMIZED_NUMBER",
+                    "PARTY_NAME_1": "Company Name",
+                    "PARTY_NAME_2": null,
+                    "PARTY_NAME_3": null,
+                    "STREET_1": "Street Name",
+                    "CITY": "City Name",
+                    "POSTAL_CODE": "48123",
+                    "COUNTRY_CODE": "DE",
+                    "ADDITIONAL_DATA": [
+                      {
+                        "QUALIFIER": "ADE",
+                        "DATA": "1256624"
+                      },
+                      {
+                        "QUALIFIER": "ILNNR",
+                        "DATA": "ANONYMIZED_NUMBER"
+                      }
+                    ],
+                    "CONTACT": [
+                      {
+                        "CONTACT_NUMBERS": [
+                          {
+                            "QUALIFIER": "TE",
+                            "NUMBER": "ANONYMIZED_NUMBER"
+                          },
+                          {
+                            "QUALIFIER": "TF",
+                            "NUMBER": "ANONYMIZED_NUMBER"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "QUALIFIER": "PR",
+                    "IDENTIFIER": "ANONYMIZED_NUMBER",
+                    "PARTY_NAME_1": "Company Name",
+                    "PARTY_NAME_2": null,
+                    "PARTY_NAME_3": null,
+                    "STREET_1": "Street Name",
+                    "CITY": "City Name",
+                    "POSTAL_CODE": "48123",
+                    "COUNTRY_CODE": "DE",
+                    "ADDITIONAL_DATA": [
+                      {
+                        "QUALIFIER": "ADE",
+                        "DATA": "1256624"
+                      }
+                    ],
+                    "CONTACT": [
+                      {
+                        "CONTACT_NUMBERS": [
+                          {
+                            "QUALIFIER": "TE",
+                            "NUMBER": "ANONYMIZED_NUMBER"
+                          },
+                          {
+                            "QUALIFIER": "TF",
+                            "NUMBER": "ANONYMIZED_NUMBER"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "REF": [
+                  {
+                    "QUALIFIER": "ON",
+                    "REFERENCE": "210.Y20",
+                    "REFERENCE_DATE": "20250805"
+                  },
+                  {
+                    "QUALIFIER": "POR",
+                    "REFERENCE": "442198",
+                    "REFERENCE_DATE": "20250805"
+                  },
+                  {
+                    "QUALIFIER": "DM",
+                    "REFERENCE": "442198",
+                    "REFERENCE_DATE": "20250805"
+                  },
+                  {
+                    "QUALIFIER": "ORGID",
+                    "REFERENCE": "1020",
+                    "ADDITIONAL_INFO": "email@domain.com"
+                  }
+                ],
+                "TXT": [
+                  {
+                    "LANGUAGE_CODED": "DE",
+                    "TEXT_LINE": [
+                      "Beispiel : +Filialnummer?: 110,Transport / Lieferbedingungen,Standard"
+                    ]
+                  },
+                  {
+                    "LANGUAGE_CODED": "DE",
+                    "TEXT_LINE": [
+                      "Sonderfrankatur/individuelle Vereinbarung,KWC. Der neue Name von"
+                    ]
+                  },
+                  {
+                    "LANGUAGE_CODED": "DE",
+                    "TEXT_LINE": [
+                      "Unterschrift gueltig!,Im Uebrigen gelten unsere Allgemeinen Verkaufs-"
+                    ]
+                  },
+                  {
+                    "LANGUAGE_CODED": "DE",
+                    "TEXT_LINE": [
+                      "Unterschrift gueltig!,Im Uebrigen gelten unsere Allgemeinen Verkaufs-"
+                    ]
+                  },
+                  {
+                    "LANGUAGE_CODED": "DE",
+                    "TEXT_LINE": [
+                      "und,Lieferbedingungen in der jeweils gueltigen Fassung"
+                    ]
+                  }
+                ],
+                "DATE": [
+                  {
+                    "QUALIFIER": "35",
+                    "DATE": "20250805"
+                  }
+                ],
+                "CURRENCY": [
+                  {
+                    "QUALIFIER": "2",
+                    "CURRENCY": "EUR",
+                    "RATE_OF_EXCHANGE": "1.0"
+                  }
+                ],
+                "TRANSPORT_DETAILS": {
+                  "ADDITIONAL_DETAILS": [
+                    {
+                      "QUALIFIER": "VSART",
+                      "DETAILS": "C4"
+                    }
+                  ]
+                },
+                "ITEM": [
+                  {
+                    "ITEM_POS": {
+                      "LINE_ITEM_NUMBER": "1000",
+                      "ITEM_DESCRIPTION": [
+                        "Brausehalter Homebox 000"
+                      ]
+                    },
+                    "ITEM_NUMBER": [
+                      {
+                        "QUALIFIER": "SVR",
+                        "ITEM_NUMBER": "ANONYMIZED_NUMBER"
+                      },
+                      {
+                        "QUALIFIER": "SA",
+                        "ITEM_NUMBER": "125303"
+                      }
+                    ],
+                    "QTY": [
+                      {
+                        "QUALIFIER": "113",
+                        "QUANTITY": "1",
+                        "QUANTITY_UNIT": "PCE"
+                      }
+                    ],
+                    "AMOUNT_DETAILS": [
+                      {
+                        "QUALIFIER": "AAA",
+                        "AMOUNT": "0.00",
+                        "CURRENCY": "EUR",
+                        "PRICE_UNIT": "1",
+                        "MEASURE_UNIT_QUALIFIER": "PCE"
+                      },
+                      {
+                        "QUALIFIER": "66",
+                        "AMOUNT": "0.00",
+                        "CURRENCY": "EUR"
+                      },
+                      {
+                        "QUALIFIER": "AAB",
+                        "AMOUNT": "101.40",
+                        "CURRENCY": "EUR",
+                        "PRICE_UNIT": "1",
+                        "MEASURE_UNIT_QUALIFIER": "PCE"
+                      }
+                    ],
+                    "REF": [
+                      {
+                        "QUALIFIER": "ON",
+                        "REFERENCE": "210.Y20I-REF",
+                        "REFERENCE_DATE": null,
+                        "ADDITIONAL_INFO": "1000"
+                      },
+                      {
+                        "QUALIFIER": "POR",
+                        "REFERENCE": "442198",
+                        "REFERENCE_DATE": null,
+                        "ADDITIONAL_INFO": "10"
+                      }
+                    ],
+                    "DATE": [
+                      {
+                        "QUALIFIER": "35",
+                        "DATE": "20250805"
+                      }
+                    ],
+                    "ALLOWANCE_CHARGE": [
+                      {
+                        "QUALIFIER": "C",
+                        "SIGN_ALLOWANCE_CHARGE": "+",
+                        "CONDITION_KEY": "PPR0",
+                        "CONDITION_TEXT": "Preis",
+                        "CONDITION_PERCENTAGE": null,
+                        "AMOUNT_DETAILS": [
+                          {
+                            "QUALIFIER": "8",
+                            "AMOUNT": "101.40"
+                          }
+                        ]
+                      },
+                      {
+                        "QUALIFIER": "C",
+                        "SIGN_ALLOWANCE_CHARGE": "+",
+                        "CONDITION_KEY": "ZPBR",
+                        "CONDITION_TEXT": "Bruttowert",
+                        "CONDITION_PERCENTAGE": null,
+                        "AMOUNT_DETAILS": [
+                          {
+                            "QUALIFIER": "8",
+                            "AMOUNT": "101.40"
+                          }
+                        ]
+                      },
+                      {
+                        "QUALIFIER": "A",
+                        "SIGN_ALLOWANCE_CHARGE": "-",
+                        "CONDITION_KEY": "Z101",
+                        "CONDITION_TEXT": "SortimentGrundrabatt",
+                        "CONDITION_PERCENTAGE": "45.250",
+                        "AMOUNT_DETAILS": [
+                          {
+                            "QUALIFIER": "8",
+                            "AMOUNT": "45.88"
+                          }
+                        ]
+                      },
+                      {
+                        "QUALIFIER": "A",
+                        "SIGN_ALLOWANCE_CHARGE": "-",
+                        "CONDITION_KEY": "ZGRH",
+                        "CONDITION_TEXT": "Extra SortimentRabat",
+                        "CONDITION_PERCENTAGE": "0.950",
+                        "AMOUNT_DETAILS": [
+                          {
+                            "QUALIFIER": "8",
+                            "AMOUNT": "0.53"
+                          }
+                        ]
+                      },
+                      {
+                        "QUALIFIER": "A",
+                        "SIGN_ALLOWANCE_CHARGE": "-",
+                        "CONDITION_KEY": "ZPBR",
+                        "CONDITION_TEXT": "Summe Zuschläge/Abschläge",
+                        "CONDITION_PERCENTAGE": "46.410",
+                        "AMOUNT_DETAILS": [
+                          {
+                            "QUALIFIER": "8",
+                            "AMOUNT": "46.41"
+                          }
+                        ]
+                      },
+                      {
+                        "QUALIFIER": "A",
+                        "SIGN_ALLOWANCE_CHARGE": "-",
+                        "CONDITION_KEY": "D100",
+                        "CONDITION_TEXT": "100%-Abschlag",
+                        "CONDITION_PERCENTAGE": "100.000",
+                        "AMOUNT_DETAILS": [
+                          {
+                            "QUALIFIER": "8",
+                            "AMOUNT": "54.99"
+                          }
+                        ]
+                      },
+                      {
+                        "QUALIFIER": "C",
+                        "SIGN_ALLOWANCE_CHARGE": "+",
+                        "CONDITION_KEY": "ZPBR",
+                        "CONDITION_TEXT": "Nettowert 1",
+                        "CONDITION_PERCENTAGE": null,
+                        "AMOUNT_DETAILS": [
+                          {
+                            "QUALIFIER": "8",
+                            "AMOUNT": "0.00"
+                          }
+                        ]
+                      },
+                      {
+                        "QUALIFIER": "C",
+                        "SIGN_ALLOWANCE_CHARGE": "+",
+                        "CONDITION_KEY": "ZPBR",
+                        "CONDITION_TEXT": "Nettowert 2",
+                        "CONDITION_PERCENTAGE": null,
+                        "AMOUNT_DETAILS": [
+                          {
+                            "QUALIFIER": "8",
+                            "AMOUNT": "0.00"
+                          }
+                        ]
+                      },
+                      {
+                        "QUALIFIER": "C",
+                        "SIGN_ALLOWANCE_CHARGE": "+",
+                        "CONDITION_KEY": "ZPBR",
+                        "CONDITION_TEXT": "Gesamtwert",
+                        "CONDITION_PERCENTAGE": null,
+                        "AMOUNT_DETAILS": [
+                          {
+                            "QUALIFIER": "8",
+                            "AMOUNT": "0.00"
+                          }
+                        ]
+                      },
+                      null
+                    ],
+                    "SCHEDULE": [
+                      {
+                        "START_DATE": "20250805",
+                        "QUANTITY": "0.0"
+                      },
+                      {
+                        "START_DATE": "20250805",
+                        "QUANTITY": "1.0"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
